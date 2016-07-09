@@ -1,13 +1,13 @@
 ```
-#Login
+# Login
 POST /api/login
-###Request
+### Request
 {
     "userName":"harsha1",
     "password":"password"
 }
 
-###Response
+### Response
 {
   "_id": "574bd6adb506ef0d1366597d",
   "userName": "harsha",
@@ -19,10 +19,10 @@ POST /api/login
 ````
 
 ````
-#Register
+# Register
 POST /api/register
 
-###Request
+### Request
 {
     "userName" : "harsha1",
     "authId" : "harsha1",
@@ -30,7 +30,7 @@ POST /api/register
     "password" : "password"
 }
 
-###Respose
+### Respose
 {
   "_id": "574bd6adb506ef0d1366597d",
   "userName": "harsha",
@@ -42,11 +42,11 @@ POST /api/register
 
 ````
 ```
-#Create Activity
+# Create Activity
 
-##POST /api/activity/
+## POST /api/activity/
 
-###Request
+### Request
 
 {
     "authId":"harsha",
@@ -54,7 +54,7 @@ POST /api/register
     "beedCount":200
 }
 
-###Response
+### Response
 {
   "__v": 0,
   "authId": "harsha",
@@ -67,7 +67,7 @@ POST /api/register
 ```
 
 ```
-#List Activity
+# List Activity
 
 GET /api/activity/:userName/:duration
 
@@ -75,7 +75,7 @@ example
 /api/activity/harsha/day
 /api/activity/harsha/week
 
-###Response
+### Response
 [
   {
     "_id": "577752dd12b4f48d198b1d7b",
