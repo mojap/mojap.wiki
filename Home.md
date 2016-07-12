@@ -3,44 +3,19 @@
 POST /api/login
 #### Request
 {
-    "userName":"harsha1",
-    "password":"password"
+    "authId":"harsha1",
+    "phoneNo":"123456789"
 }
 
 #### Response
 {
-  "_id": "574bd6adb506ef0d1366597d",
-  "userName": "harsha",
-  "authId": "harsha",
-  "email": "abc@abc.com",
-  "password": "4e1417e5-584d-4254-ac7c-69f302e56527",
-  "__v": 0
+  "__v": 0,
+  "authId": "harsha6",
+  "phoneNo": "12346",
+  "_id": "5784864ab8fad6d438dc32f8"
 }
 ````
 
-````
-## Register
-POST /api/register
-
-#### Request
-{
-    "userName" : "harsha1",
-    "authId" : "harsha1",
-    "email" : "abc1@abc.com",
-    "password" : "password"
-}
-
-#### Respose
-{
-  "_id": "574bd6adb506ef0d1366597d",
-  "userName": "harsha",
-  "authId": "harsha",
-  "email": "abc@abc.com",
-  "password": "4e1417e5-584d-4254-ac7c-69f302e56527",
-  "__v": 0
-}
-
-````
 ```
 ## Create Activity
 
