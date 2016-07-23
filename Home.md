@@ -1,4 +1,7 @@
 ```
+#Dev URL: https://mojapdev.herokuapp.com
+```
+```
 ## Login
 POST /api/login
 #### Request
@@ -25,20 +28,19 @@ POST /api/activity/
 
 {
     "authId":"harsha",
-    "dateTime":"2016-07-02T01:00:00.000Z",
-    "beedCount":200
+    "beedCountForDay":200
 }
 
 #### Response
 {
   "__v": 0,
   "authId": "harsha",
-  "dateTime": "2016-07-02T01:00:00.000Z",
-  "_id": "5777566f864fb2521f5eebb4",
-  "beedCount": 200,
+  "dateTime": "2016-07-23T22:00:00.000Z",
+  "_id": "5793f69d00171d0300f578f1",
+  "beedCountForDay": 110,
+  "beedCount": 110,
   "prayerKey": "prayer"
 }
-
 ```
 
 ```
@@ -53,18 +55,11 @@ example
 ### Response
 [
   {
-    "_id": "577752dd12b4f48d198b1d7b",
+    "_id": "5793f69d00171d0300f578f1",
     "authId": "harsha",
-    "dateTime": "2016-07-08T05:00:00.000Z",
+    "dateTime": "2016-07-23T22:00:00.000Z",
     "__v": 0,
-    "beedCount": 110,
-    "prayerKey": "prayer"
-  },
-  {
-    "_id": "577752e912b4f48d198b1d7c",
-    "authId": "harsha",
-    "dateTime": "2016-07-08T04:00:00.000Z",
-    "__v": 0,
+    "beedCountForDay": 110,
     "beedCount": 110,
     "prayerKey": "prayer"
   }
