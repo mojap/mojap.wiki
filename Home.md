@@ -51,17 +51,154 @@ GET /api/activity/:userName/:duration
 example 
 /api/activity/harsha/day
 /api/activity/harsha/week
+/api/activity/harsha/month
 
 ### Response
-[
-  {
-    "_id": "5793f69d00171d0300f578f1",
-    "authId": "harsha",
-    "dateTime": "2016-07-23T22:00:00.000Z",
-    "__v": 0,
-    "beedCountForDay": 110,
-    "beedCount": 110,
-    "prayerKey": "prayer"
+####Daily Response
+{
+  "value": [
+    {
+      "dateTime": "2016-07-29T18:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-29T19:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-29T20:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-29T21:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-29T22:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-29T23:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T00:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T01:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T02:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T03:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T04:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T05:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T06:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T07:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T08:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T09:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T10:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T11:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T12:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T13:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T14:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T15:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T16:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T17:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T18:00:00+00:00",
+      "beedCount": 0
+    }
+  ]
+}
+
+####Weekly/Monthly response
+{
+  "value": [
+    {
+      "dateTime": "2016-07-23T00:00:00+00:00",
+      "beedCount": 110
+    },
+    {
+      "dateTime": "2016-07-24T00:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-25T00:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-26T00:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-27T00:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-28T00:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-29T00:00:00+00:00",
+      "beedCount": 0
+    },
+    {
+      "dateTime": "2016-07-30T00:00:00+00:00",
+      "beedCount": 0
+    }
+  ],
+  "highestActivity": {
+    "dateTime": "2016-07-23T00:00:00+00:00",
+    "beedCount": 110
   }
-]
+}
 ```
