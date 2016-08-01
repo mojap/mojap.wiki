@@ -45,13 +45,14 @@ POST /api/activity/
 
 ```
 # List Activity
+get the beadcount for each timeperiod, client provides the timezone offset in req params. 
 
-GET /api/activity/:userName/:duration
+GET /api/activity/:userName/:duration?offset={value}
 
 example 
-/api/activity/harsha/day
-/api/activity/harsha/week
-/api/activity/harsha/month
+/api/activity/harsha/day?offset=-7
+/api/activity/harsha/week?offset=-7
+/api/activity/harsha/monthoffset=-7
 
 ### Response
 ####Daily Response
