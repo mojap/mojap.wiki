@@ -12,10 +12,11 @@ POST /api/login
 
 #### Response
 {
+  "_id": "5784864ab8fad6d438dc32f8",
+  "authId": "harsha",
+  "phoneNo": "1234567890",
   "__v": 0,
-  "authId": "harsha6",
-  "phoneNo": "12346",
-  "_id": "5784864ab8fad6d438dc32f8"
+  "totalBeeds": 215
 }
 ````
 
