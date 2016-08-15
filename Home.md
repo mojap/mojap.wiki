@@ -22,7 +22,9 @@ POST /api/login
 ```
 ## Create Activity
 
-POST /api/activity/
+POST /api/activity?offset=timeZoneName
+
+e.g /api/activity?offset=America/Los_Angeles
 
 #### Request
 
@@ -40,6 +42,22 @@ POST /api/activity/
   "beedCountForDay": 110,
   "beedCount": 110,
   "prayerKey": "prayer"
+}
+```
+
+```
+# Reset Activity
+POST /api/activity/reset?offset=timeZoneName
+e.g./api/activity/reset?offset=America/Los_Angeles
+
+{
+    "authId":"harsha"
+}
+
+###Response
+{
+  "ok": 1,
+  "n": 2(count of records removed)
 }
 ```
 
