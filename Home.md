@@ -250,3 +250,22 @@ Report Object
 }
 
 ```
+
+```
+# Create Report
+POST /api/install
+
+{
+	"authId":"harsha",
+	"token":"gag%ass^ghb12",
+	"type":"gcm"
+}
+
+###Response
+{
+  "ok": 1,
+  "nModified": 1,
+  "n": 1
+}
+
+```
