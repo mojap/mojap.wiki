@@ -222,3 +222,31 @@ example
   }
 }
 ```
+```
+# Create Report
+POST /api/report/create
+
+{
+    "reporter":authId of the user
+    "reportDetails":Description of the issue/feedback
+}
+
+e.g.
+{
+    "reporter":"harsha",
+    "reportDetails":"Test report deatils"
+}
+
+###Response
+Report Object
+{
+  "__v": 0,
+  "reporter": "harsha",
+  "reportDetails": "Test report deatils",
+  "_id": "57d50bccea6785ab0a9b7081",
+  "createdDate": "2016-09-11T07:46:20.804Z",
+  "reportType": "issue",
+  "reportStatus": "new"
+}
+
+```
